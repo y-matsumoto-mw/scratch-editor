@@ -64,6 +64,7 @@ import remixIcon from './icon--remix.svg';
 import dropdownCaret from './dropdown-caret.svg';
 import debugIcon from '../debug-modal/icons/icon--debug.svg';
 
+import roboratchLogo from './roboratch_logo.svg';
 import scratchLogo from './scratch-logo.svg';
 import scratchLogoAndroid from './scratch-logo-android.svg';
 import ninetiesLogo from './nineties_logo.svg';
@@ -99,7 +100,9 @@ const ariaMessages = defineMessages({
     }
 });
 
-const getScratchLogo = platform => (platform === PLATFORM.ANDROID ? scratchLogoAndroid : scratchLogo);
+// modify by y.matsumoto.mw
+// const getScratchLogo = platform => (platform === PLATFORM.ANDROID ? scratchLogoAndroid : scratchLogo);
+const getScratchLogo = platform => (platform === PLATFORM.ANDROID ? scratchLogoAndroid : roboratchLogo);
 
 const MenuBarItemTooltip = ({
     children,
@@ -457,34 +460,43 @@ class MenuBar extends React.Component {
                     </div>
                     <Divider className={classNames(styles.divider)} />
                     <div className={styles.fileGroup}>
-                        <button
-                            aria-label={this.props.intl.formatMessage(ariaMessages.tutorials)}
-                            className={
-                                classNames(styles.menuBarItem, styles.noOffset, styles.hoverable, 'tutorials-button')
-                            }
-                            onClick={this.props.onOpenTipLibrary}
-                        >
-                            <img
-                                className={styles.helpIcon}
-                                src={helpIcon}
-                            />
-                            <span className={styles.tutorialsLabel}>
-                                <FormattedMessage {...ariaMessages.tutorials} />
-                            </span>
-                        </button>
-                        <button
-                            aria-label={this.props.intl.formatMessage(ariaMessages.debug)}
-                            className={classNames(styles.menuBarItem, styles.noOffset, styles.hoverable)}
-                            onClick={this.props.onOpenDebugModal}
-                        >
-                            <img
-                                className={styles.helpIcon}
-                                src={debugIcon}
-                            />
-                            <span className={styles.debugLabel}>
-                                <FormattedMessage {...ariaMessages.debug} />
-                            </span>
-                        </button>
+                        {this.props.showTutorials && ( // add by y.matsumoto.mw
+                            <button
+                                aria-label={this.props.intl.formatMessage(ariaMessages.tutorials)}
+                                className={
+                                    classNames(
+                                        styles.menuBarItem,
+                                        styles.noOffset,
+                                        styles.hoverable,
+                                        'tutorials-button'
+                                    )
+                                }
+                                onClick={this.props.onOpenTipLibrary}
+                            >
+                                <img
+                                    className={styles.helpIcon}
+                                    src={helpIcon}
+                                />
+                                <span className={styles.tutorialsLabel}>
+                                    <FormattedMessage {...ariaMessages.tutorials} />
+                                </span>
+                            </button>
+                        )}
+                        {this.props.showDebug && ( // add by y.matsumoto.mw
+                            <button
+                                aria-label={this.props.intl.formatMessage(ariaMessages.debug)}
+                                className={classNames(styles.menuBarItem, styles.noOffset, styles.hoverable)}
+                                onClick={this.props.onOpenDebugModal}
+                            >
+                                <img
+                                    className={styles.helpIcon}
+                                    src={debugIcon}
+                                />
+                                <span className={styles.debugLabel}>
+                                    <FormattedMessage {...ariaMessages.debug} />
+                                </span>
+                            </button>
+                        )}
                     </div>
                 </div>
 
@@ -707,6 +719,8 @@ MenuBar.propTypes = {
     projectTitle: PropTypes.string,
     renderLogin: PropTypes.func,
     shouldSaveBeforeTransition: PropTypes.func,
+    showTutorials: PropTypes.bool, // add by y.matsumoto.mw
+    showDebug: PropTypes.bool, // add by y.matsumoto.mw
     showComingSoon: PropTypes.bool,
     username: PropTypes.string,
     avatarBadge: PropTypes.number,

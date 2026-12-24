@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="RoboLight"
+   width="388.85117"
+   height="382.17001"
+   viewBox="0 0 388.85117 382.17001"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+            .cls-1{fill:#330;}.cls-2{stroke-linejoin:round;stroke-width:4.89px;}.cls-2,.cls-3,.cls-4{fill:none;}.cls-2,.cls-3,.cls-5{stroke:#330;}.cls-3,.cls-4,.cls-6,.cls-5,.cls-7,.cls-8{stroke-miterlimit:10;}.cls-3,.cls-6,.cls-5,.cls-7,.cls-8{stroke-width:5px;}.cls-4{stroke:#ff3;stroke-linecap:round;stroke-width:10px;}.cls-6{fill:#231815;}.cls-6,.cls-7,.cls-8{stroke:#40210f;}.cls-9{fill:#c00;}.cls-5{fill:#fff;}.cls-10{fill:#ff3;}.cls-7{fill:#cc9;}.cls-8{fill:#f8c284;}</style>
+  </defs>
+  <g
+     id="left-leg"
+     transform="translate(-0.57845044,-3.9200001)">
+    <rect
+       class="cls-7"
+       x="232.31"
+       y="285.20001"
+       width="32"
+       height="87.519997"
+       id="rect1" />
+    <rect
+       class="cls-6"
+       x="216.22"
+       y="340.64999"
+       width="85.989998"
+       height="42.93"
+       id="rect2" />
+  </g>
+  <g
+     id="right-leg"
+     transform="translate(-0.57845044,-3.9200001)">
+    <rect
+       class="cls-7"
+       x="125.77"
+       y="285.20001"
+       width="32"
+       height="87.519997"
+       transform="rotate(180,141.77,328.96)"
+       id="rect3" />
+    <rect
+       class="cls-6"
+       x="87.860001"
+       y="340.64999"
+       width="85.989998"
+       height="42.93"
+       transform="rotate(180,130.86,362.12)"
+       id="rect4" />
+  </g>
+  <g
+     id="body-color"
+     transform="translate(-0.57845044,-3.9200001)">
+    <path
+       class="cls-9"
+       d="M 344.23,157.4 297.48,307.82 H 93.34 L 45.69,157.4 C 45.68,74.96 112.51,8.13 194.95,8.13 c 82.44,0 149.27,66.83 149.27,149.27 z"
+       id="path4" />
+  </g>
+  <g
+     id="body-line"
+     transform="translate(-0.57845044,-3.9200001)">
+    <path
+       class="cls-3"
+       d="M 344.9,155.69 C 344.9,73.25 278.07,6.42 195.63,6.42 113.19,6.42 46.36,73.25 46.36,155.69"
+       id="path5" />
+    <path
+       class="cls-3"
+       d="m 308.4612,154.91334 c 0,-58.522822 -50.51591,-105.964347 -112.8312,-105.964347 -62.3153,0 -112.831197,47.441525 -112.831197,105.964347"
+       id="path5-2"
+       style="fill:none;stroke:#333300;stroke-width:5px;stroke-miterlimit:10" />
+    <polygon
+       class="cls-2"
+       points="46.36,155.69 345.05,155.69 298.15,306.11 94.01,306.11 "
+       id="polygon5" />
+  </g>
+  <g
+     id="Light"
+     transform="translate(-0.57845044,-3.9200001)">
+    <circle
+       class="cls-10"
+       cx="194.5"
+       cy="206.39"
+       r="17.379999"
+       id="circle6" />
+    <line
+       class="cls-4"
+       x1="194.5"
+       y1="180.44"
+       x2="194.5"
+       y2="135.5"
+       id="line6" />
+    <line
+       class="cls-4"
+       x1="176.14999"
+       y1="188.03999"
+       x2="144.37"
+       y2="156.25999"
+       id="line7" />
+    <line
+       class="cls-4"
+       x1="168.55"
+       y1="206.39"
+       x2="123.61"
+       y2="206.39"
+       id="line8" />
+    <line
+       class="cls-4"
+       x1="176.14999"
+       y1="224.74001"
+       x2="144.37"
+       y2="256.51999"
+       id="line9" />
+    <line
+       class="cls-4"
+       x1="194.5"
+       y1="232.34"
+       x2="194.5"
+       y2="277.29001"
+       id="line10" />
+    <line
+       class="cls-4"
+       x1="212.85001"
+       y1="224.74001"
+       x2="244.63"
+       y2="256.51999"
+       id="line11" />
+    <line
+       class="cls-4"
+       x1="220.45"
+       y1="206.39"
+       x2="265.39001"
+       y2="206.39"
+       id="line12" />
+    <line
+       class="cls-4"
+       x1="212.85001"
+       y1="188.03999"
+       x2="244.63"
+       y2="156.25999"
+       id="line13" />
+  </g>
+  <g
+     id="left-eye"
+     transform="translate(-0.57845044,-3.9200001)">
+    <circle
+       class="cls-5"
+       cx="270.20001"
+       cy="111.98"
+       r="32.02"
+       id="circle13" />
+    <circle
+       class="cls-1"
+       cx="270.20001"
+       cy="111.98"
+       r="20.91"
+       id="circle14" />
+  </g>
+  <g
+     id="right-eye"
+     transform="translate(-0.57845044,-3.9200001)">
+    <circle
+       class="cls-5"
+       cx="119.8"
+       cy="111.98"
+       r="32.02"
+       id="circle15" />
+    <circle
+       class="cls-1"
+       cx="119.8"
+       cy="111.98"
+       r="20.91"
+       id="circle16" />
+  </g>
+  <rect
+     id="left-arm"
+     class="cls-8"
+     x="203.25098"
+     y="281.2919"
+     width="29.139999"
+     height="145.87"
+     rx="14.57"
+     ry="14.57"
+     transform="rotate(-25)" />
+  <rect
+     id="right-arm"
+     class="cls-8"
+     x="-149.16446"
+     y="-262.81897"
+     width="29.139999"
+     height="145.87"
+     rx="14.57"
+     ry="14.57"
+     transform="rotate(-155)" />
+</svg>

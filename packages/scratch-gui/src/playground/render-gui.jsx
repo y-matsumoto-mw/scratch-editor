@@ -9,7 +9,8 @@ import log from '../lib/log.js';
 import {PLATFORM} from '../lib/platform.js';
 
 const onClickLogo = () => {
-    window.location = 'https://scratch.mit.edu';
+    // window.location = 'https://scratch.mit.edu';
+    window.location = 'https://roboratch.jp'; // modified by y.matsumoto.mw
 };
 
 const handleTelemetryModalCancel = () => {
@@ -78,9 +79,9 @@ export default appTarget => {
             /> :
             <WrappedGui
                 canEditTitle
-                backpackVisible
-                showComingSoon
-                backpackHost={backpackHost}
+                // backpackVisible
+                // showComingSoon
+                // backpackHost={backpackHost}
                 canSave={false}
                 onClickLogo={onClickLogo}
             />

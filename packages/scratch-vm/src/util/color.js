@@ -199,6 +199,16 @@ class Color {
             b: (fraction0 * rgb0.b) + (fraction1 * rgb1.b)
         };
     }
+
+    /**
+     * check rgb value is black? add by y.matsumoto.mw
+     * @param {*} rgb - the color
+     * @returns true color=black false color!=black
+     * @author y.matsumoto.mw
+     */
+    static isBlack (rgb) {
+        return rgb.r === 0 && rgb.g === 0 && rgb.b === 0;
+    }
 }
 
 module.exports = Color;

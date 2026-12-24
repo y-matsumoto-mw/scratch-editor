@@ -62,19 +62,37 @@ const projectData = (translateFunction?: TranslatorFunction): object => {
                 currentCostume: 0,
                 costumes: [
                     {
-                        assetId: 'bcf454acf82e4504149f7ffe07081dbc',
+                        assetId: '486d8e736a517877e6f1c862a61aa509',
                         name: translator(messages.costume, {index: 1}),
                         bitmapResolution: 1,
-                        md5ext: 'bcf454acf82e4504149f7ffe07081dbc.svg',
+                        md5ext: '486d8e736a517877e6f1c862a61aa509.svg',
                         dataFormat: 'svg',
                         rotationCenterX: 48,
                         rotationCenterY: 50
                     },
                     {
-                        assetId: '0fb9be3e8397c983338cb71dc84d0b25',
+                        assetId: 'a21d391408f76ee7224908beaea664c3',
                         name: translator(messages.costume, {index: 2}),
                         bitmapResolution: 1,
-                        md5ext: '0fb9be3e8397c983338cb71dc84d0b25.svg',
+                        md5ext: 'a21d391408f76ee7224908beaea664c3.svg',
+                        dataFormat: 'svg',
+                        rotationCenterX: 46,
+                        rotationCenterY: 53
+                    },
+                    {
+                        assetId: 'ce8525a836041da2212ce59c0f59d3b4',
+                        name: translator(messages.costume, {index: 3}),
+                        bitmapResolution: 1,
+                        md5ext: 'ce8525a836041da2212ce59c0f59d3b4.svg',
+                        dataFormat: 'svg',
+                        rotationCenterX: 46,
+                        rotationCenterY: 53
+                    },
+                    {
+                        assetId: '532dfd4fa56ecda3ab4a860bf3b363cc',
+                        name: translator(messages.costume, {index: 4}),
+                        bitmapResolution: 1,
+                        md5ext: '532dfd4fa56ecda3ab4a860bf3b363cc.svg',
                         dataFormat: 'svg',
                         rotationCenterX: 46,
                         rotationCenterY: 53

@@ -1,0 +1,62 @@
+[
+    {
+        "userName": "student1",
+        "deviceName": "RoboRatch-S1",
+        "status": true
+    },
+    {
+        "userName": "student2",
+        "deviceName": "RoboRatch-S2",
+        "status": true
+    },
+    {
+        "userName": "student3",
+        "deviceName": "RoboRatch-S3",
+        "status": true
+    },
+    {
+        "userName": "student4",
+        "deviceName": "RoboRatch-S4",
+        "status": true
+    },
+    {
+        "userName": "student5",
+        "deviceName": "RoboRatch-S5",
+        "status": true
+    },
+    {
+        "userName": "student6",
+        "deviceName": "RoboRatch-S6",
+        "status": true
+    },
+    {
+        "userName": "student7",
+        "deviceName": "RoboRatch-S7",
+        "status": true
+    },
+    {
+        "userName": "student8",
+        "deviceName": "RoboRatch-S8",
+        "status": true
+    },
+    {
+        "userName": "student9",
+        "deviceName": "RoboRatch-S9",
+        "status": true
+    },
+    {
+        "userName": "student10",
+        "deviceName": "RoboRatch-S10",
+        "status": true
+    },
+    {
+        "userName": "testuser",
+        "deviceName": "RoboRatch-",
+        "status": true
+    },
+    {
+        "userName": "user5",
+        "deviceName": "ESP32",
+        "status": true
+    }
+]

@@ -10,6 +10,11 @@ const messages = defineMessages({
         defaultMessage: 'my variable',
         description: 'Name for the default variable',
         id: 'gui.defaultProject.variable'
+    },
+    sprites: {
+        defaultMessage: 'RoboRatch',
+        description: 'RoboRatch sprite',
+        id: 'gui.extension.roboratch.name'
     }
 });
 

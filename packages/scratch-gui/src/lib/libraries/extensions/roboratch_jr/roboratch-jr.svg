@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="RoboLight"
+   width="48"
+   height="48"
+   viewBox="0 0 48.000001 48"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1">RoboRatchJr</title>
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+            .cls-1{fill:#330;}.cls-2{stroke-linejoin:round;stroke-width:4.89px;}.cls-2,.cls-3,.cls-4{fill:none;}.cls-2,.cls-3,.cls-5{stroke:#330;}.cls-3,.cls-4,.cls-6,.cls-5,.cls-7,.cls-8{stroke-miterlimit:10;}.cls-3,.cls-6,.cls-5,.cls-7,.cls-8{stroke-width:5px;}.cls-4{stroke:#ff3;stroke-linecap:round;stroke-width:10px;}.cls-6{fill:#231815;}.cls-6,.cls-7,.cls-8{stroke:#40210f;}.cls-9{fill:#c00;}.cls-5{fill:#fff;}.cls-10{fill:#ff3;}.cls-7{fill:#cc9;}.cls-8{fill:#f8c284;}</style>
+  </defs>
+  <rect
+     class="cls-6"
+     x="-33.82571"
+     y="-44.651268"
+     width="11.069856"
+     height="3.0127442"
+     transform="scale(-1)"
+     id="left-battery"
+     style="fill:#000000;stroke:#40210f;stroke-width:0.62;stroke-miterlimit:0" />
+  <g
+     id="left-wheel"
+     transform="matrix(-0.09555609,-0.01773545,-0.02988961,0.13581907,48.084166,-1.4509046)">
+    <g
+       id="wheel-back"
+       transform="matrix(0.86642404,0,0,1.1259427,-20.459227,-37.913097)"
+       style="stroke-width:1.00178">
+      <ellipse
+         style="fill:#000000;stroke:#333300;stroke-width:1.00967;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-4-3-7-6"
+         cx="98.448517"
+         cy="284.75607"
+         rx="52.239128"
+         ry="72.125046"
+         transform="matrix(0.99839068,0.05671017,-0.23129167,0.97288446,0,0)" />
+      <ellipse
+         style="fill:#ffffff;stroke:#333300;stroke-width:1.0154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-2-0-2-1-9"
+         cx="113.67365"
+         cy="288.6691"
+         rx="34.765236"
+         ry="61.624512"
+         transform="matrix(0.9989691,0.04539525,-0.27324389,0.96194479,0,0)" />
+      <ellipse
+         style="fill:#333300;stroke:#333300;stroke-width:0.898891;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-2-7-8-8-3-4"
+         cx="-338.35974"
+         cy="303.96902"
+         rx="9.6352072"
+         ry="35.765942"
+         transform="matrix(1.5263255,0.20659662,-0.32580168,0.76963436,645.73015,118.35781)" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M 39.316297,330.93213 23.522528,242.42131 Z"
+         id="path6-6-49-9-9-2-5" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M 62.55417,292.19635 0.28465523,281.15709 Z"
+         id="path6-6-2-5-2-2" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M 1.8773468,333.95957 67.227676,239.18687 Z"
+         id="path6-6-4-1-4-7-3" />
+    </g>
+    <rect
+       class="cls-7"
+       x="88.553551"
+       y="263.34299"
+       width="61.359398"
+       height="35.53109"
+       id="rect1-8-8-6"
+       style="fill:#000000;stroke:#333300;stroke-width:7.83921px;stroke-miterlimit:10"
+       transform="matrix(0.99197332,0.12644736,-0.29203367,0.95640804,0,0)" />
+  </g>
+  <rect
+     class="cls-6"
+     x="-21.348885"
+     y="-44.639973"
+     width="11.047264"
+     height="3.2158177"
+     transform="scale(-1)"
+     id="right-battery"
+     style="fill:#000000;stroke-width:0.726427;stroke-miterlimit:0" />
+  <g
+     id="body-line"
+     transform="matrix(0.12022575,0,0.00177843,0.13277847,1.2053193,0.09519042)"
+     style="fill:#ff0000;stroke-width:1.00252">
+    <path
+       class="cls-3"
+       d="M 349.63529,155.66327 C 349.59622,73.252307 280.61755,6.4458473 195.56606,6.4458473 110.51457,6.4458473 41.599223,73.252307 41.638283,155.66327"
+       id="path5"
+       style="fill:#fe0000" />
+    <path
+       class="cls-3"
+       d="m 324.10181,155.69 c 0,-56.323194 -53.68991,-101.981601 -119.92058,-101.981601 -66.23067,0 -119.920581,45.658407 -119.920581,101.981601"
+       id="path5-4"
+       style="fill:#ffffff;stroke:#333300;stroke-miterlimit:10" />
+    <path
+       id="polygon5"
+       style="fill:#fe0000;fill-rule:evenodd;stroke:#333300;stroke-linejoin:round"
+       class="cls-2"
+       d="m 349.63515,158.20103 -73.86567,153.2481 H 65.20207 L 41.540806,158.20103 Z" />
+  </g>
+  <g
+     id="Light"
+     transform="matrix(0.12647078,0,0,0.12647078,1.4309133,10.411663)"
+     style="fill:#cccccc">
+    <circle
+       class="cls-10"
+       cx="194.5"
+       cy="206.39"
+       r="17.379999"
+       id="circle6"
+       style="fill:#dddddd;stroke:#333300" />
+  </g>
+  <g
+     id="left-eye"
+     transform="matrix(0.12647078,0,0,0.12647078,1.0554295,0.84999888)">
+    <circle
+       class="cls-5"
+       cx="270.20001"
+       cy="111.98"
+       r="32.02"
+       id="circle13" />
+    <circle
+       class="cls-1"
+       cx="270.20001"
+       cy="111.98"
+       r="20.91"
+       id="circle14" />
+  </g>
+  <g
+     id="right-eye"
+     transform="matrix(0.12647078,0,0,0.12647078,2.0554545,0.39500022)">
+    <circle
+       class="cls-5"
+       cx="119.8"
+       cy="111.98"
+       r="32.02"
+       id="circle15" />
+    <circle
+       class="cls-1"
+       cx="119.8"
+       cy="111.98"
+       r="20.91"
+       id="circle16" />
+  </g>
+  <g
+     id="g6-9"
+     transform="matrix(0.0922757,0,0,0.14281617,5.0056967,-3.7029981)">
+    <rect
+       class="cls-7"
+       x="6.7094765"
+       y="261.56332"
+       width="62.040119"
+       height="34.637241"
+       id="rect1-8-8"
+       style="fill:#000000;stroke:#333300;stroke-width:7.7828px;stroke-miterlimit:10" />
+    <g
+       id="wheel"
+       transform="matrix(0.86642404,0,0,1.1259427,-12.95626,-39.391193)">
+      <ellipse
+         style="fill:#000000;stroke:#333300;stroke-width:7.32787;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-4-3-7"
+         cx="85.784958"
+         cy="284.0217"
+         rx="52.380787"
+         ry="71.574883"
+         transform="matrix(0.99910028,0.04241026,-0.18758918,0.98224758,0,0)" />
+      <ellipse
+         style="fill:#ffffff;stroke:#333300;stroke-width:5.50767;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-2-0-2-1"
+         cx="106.40749"
+         cy="282.62372"
+         rx="34.138145"
+         ry="62.040379"
+         transform="matrix(0.99482987,0.10155551,-0.27395154,0.9617435,0,0)" />
+      <ellipse
+         style="fill:#333300;stroke:#333300;stroke-width:2.34143;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         id="path1-2-7-8-8-3"
+         cx="66.109413"
+         cy="283.76794"
+         rx="14.130006"
+         ry="27.089476"
+         transform="matrix(0.99819623,0.06003573,-0.13358109,0.99103789,0,0)" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-width:4.91885;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M 38.703914,328.27513 20.569896,234.04522 Z"
+         id="path6-6-49-9-9-2" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-width:4.529;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M 64.5584,282.92928 -10.576471,282.3063 Z"
+         id="path6-6-2-5-2" />
+      <path
+         style="fill:#ffffff;stroke:#333300;stroke-width:5.3615;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0"
+         d="M -5.0127144,329.81341 60.337615,235.04072 Z"
+         id="path6-6-4-1-4-7" />
+    </g>
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>RoboRatchJr</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

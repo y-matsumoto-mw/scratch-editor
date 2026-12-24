@@ -29,6 +29,9 @@ class ScratchLinkWebSocket {
 
         let pathname;
         switch (this._type) {
+        case 'WebBLE': // add by y-matsumoto@microworks
+            pathname = 'scratch/webble';
+            break;
         case 'BLE':
             pathname = 'scratch/ble';
             break;

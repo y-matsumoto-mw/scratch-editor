@@ -10,47 +10,334 @@ import penInsetIconURL from './pen/pen-small.svg';
 import videoSensingIconURL from './videoSensing/video-sensing.png';
 import videoSensingInsetIconURL from './videoSensing/video-sensing-small.svg';
 
-import text2speechIconURL from './text2speech/text2speech.png';
-import text2speechInsetIconURL from './text2speech/text2speech-small.svg';
+//import text2speechIconURL from './text2speech/text2speech.png';
+//import text2speechInsetIconURL from './text2speech/text2speech-small.svg';
 
-import translateIconURL from './translate/translate.png';
-import translateInsetIconURL from './translate/translate-small.png';
+//import translateIconURL from './translate/translate.png';
+//import translateInsetIconURL from './translate/translate-small.png';
 
-import makeymakeyIconURL from './makeymakey/makeymakey.png';
-import makeymakeyInsetIconURL from './makeymakey/makeymakey-small.svg';
+//import makeymakeyIconURL from './makeymakey/makeymakey.png';
+//import makeymakeyInsetIconURL from './makeymakey/makeymakey-small.svg';
 
 import microbitIconURL from './microbit/microbit.png';
 import microbitInsetIconURL from './microbit/microbit-small.svg';
 import microbitConnectionIconURL from './microbit/microbit-illustration.svg';
 import microbitConnectionSmallIconURL from './microbit/microbit-small.svg';
 
-import ev3IconURL from './ev3/ev3.png';
-import ev3InsetIconURL from './ev3/ev3-small.svg';
-import ev3ConnectionIconURL from './ev3/ev3-hub-illustration.svg';
-import ev3ConnectionSmallIconURL from './ev3/ev3-small.svg';
+//import ev3IconURL from './ev3/ev3.png';
+//import ev3InsetIconURL from './ev3/ev3-small.svg';
+//import ev3ConnectionIconURL from './ev3/ev3-hub-illustration.svg';
+//import ev3ConnectionSmallIconURL from './ev3/ev3-small.svg';
 
-import wedo2IconURL from './wedo2/wedo.png'; // TODO: Rename file names to match variable/prop names?
-import wedo2InsetIconURL from './wedo2/wedo-small.svg';
-import wedo2ConnectionIconURL from './wedo2/wedo-illustration.svg';
-import wedo2ConnectionSmallIconURL from './wedo2/wedo-small.svg';
-import wedo2ConnectionTipIconURL from './wedo2/wedo-button-illustration.svg';
+//import wedo2IconURL from './wedo2/wedo.png'; // TODO: Rename file names to match variable/prop names?
+//import wedo2InsetIconURL from './wedo2/wedo-small.svg';
+//import wedo2ConnectionIconURL from './wedo2/wedo-illustration.svg';
+//import wedo2ConnectionSmallIconURL from './wedo2/wedo-small.svg';
+//import wedo2ConnectionTipIconURL from './wedo2/wedo-button-illustration.svg';
 
-import boostIconURL from './boost/boost.png';
-import boostInsetIconURL from './boost/boost-small.svg';
-import boostConnectionIconURL from './boost/boost-illustration.svg';
-import boostConnectionSmallIconURL from './boost/boost-small.svg';
-import boostConnectionTipIconURL from './boost/boost-button-illustration.svg';
+//import boostIconURL from './boost/boost.png';
+//import boostInsetIconURL from './boost/boost-small.svg';
+//import boostConnectionIconURL from './boost/boost-illustration.svg';
+//import boostConnectionSmallIconURL from './boost/boost-small.svg';
+//import boostConnectionTipIconURL from './boost/boost-button-illustration.svg';
 
-import gdxforIconURL from './gdxfor/gdxfor.png';
-import gdxforInsetIconURL from './gdxfor/gdxfor-small.svg';
-import gdxforConnectionIconURL from './gdxfor/gdxfor-illustration.svg';
-import gdxforConnectionSmallIconURL from './gdxfor/gdxfor-small.svg';
+//import gdxforIconURL from './gdxfor/gdxfor.png';
+//import gdxforInsetIconURL from './gdxfor/gdxfor-small.svg';
+//import gdxforConnectionIconURL from './gdxfor/gdxfor-illustration.svg';
+//import gdxforConnectionSmallIconURL from './gdxfor/gdxfor-small.svg';
 
-import faceSensingIconURL from './faceSensing/faceSensing.png';
-import faceSensingInsetIconURL from './faceSensing/faceSensing-small.svg';
+//import faceSensingIconURL from './faceSensing/faceSensing.png';
+//import faceSensingInsetIconURL from './faceSensing/faceSensing-small.svg';
+import roboratchWorkshopIconURL from './roboratch_workshop/roboratch_workshop.png';
+import roboratchWorkshopInsetIconURL from './roboratch_workshop/roboratch-small_cyan.svg';
+import roboratchWorkshopConnectionIconURL from './roboratch_workshop/roboratch-connect.svg';
+import roboratchWorkshopConnectionSmallIconURL from './roboratch_workshop/roboratch-small_cyan.svg';
 
+import roboratchBeginnerIconURL from './roboratch_beginner/roboratch_beginner.png';
+import roboratchBeginnerInsetIconURL from './roboratch_beginner/roboratch-small_green.svg';
+import roboratchBeginnerConnectionIconURL from './roboratch_beginner/roboratch-connect.svg';
+import roboratchBeginnerConnectionSmallIconURL from './roboratch_beginner/roboratch-small_green.svg';
+
+import roboratchIconURL from './roboratch/roboratch.png';
+import roboratchInsetIconURL from './roboratch/roboratch-small.svg';
+import roboratchConnectionIconURL from './roboratch/roboratch-connect.svg';
+import roboratchConnectionSmallIconURL from './roboratch/roboratch-small.svg';
+
+import roboratchDeveloperIconURL from './roboratch_developer/roboratch.png';
+import roboratchDeveloperInsetIconURL from './roboratch_developer/roboratch-small.svg';
+import roboratchDeveloperConnectionIconURL from './roboratch_developer/roboratch-connect.svg';
+import roboratchDeveloperConnectionSmallIconURL from './roboratch_developer/roboratch-small.svg';
+
+import roboratchJrIconURL from './roboratch_jr/roboratch-jr.png';
+import roboratchJrInsetIconURL from './roboratch_jr/roboratch-jr.svg';
+import roboratchJrConnectionIconURL from './roboratch_jr/roboratch-connect.svg';
+import roboratchJrConnectionSmallIconURL from './roboratch_jr/roboratch-jr.svg';
+
+// import roboratchBigIconURL from './roboratch_big/roboratch-big.png';
+// import roboratchBigInsetIconURL from './roboratch_big/roboratch-big.svg';
+// import roboratchBigConnectionIconURL from './roboratch_big/roboratch-connect.svg';
+// import roboratchBigConnectionSmallIconURL from './roboratch_big/roboratch-big.svg';
+
+import roboratchMultiIconURL from './roboratch_multi/roboratch-multi.png';
+import roboratchMultiInsetIconURL from './roboratch_multi/roboratch-multi.svg';
+import roboratchMultiConnectionIconURL from './roboratch_multi/roboratch-connect.svg';
+import roboratchMultiConnectionSmallIconURL from './roboratch_multi/roboratch-multi.svg';
 export default [
     {
+        // name: 'RoboRatch',
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.workshop.name"
+            />
+        ),
+        extensionId: 'roborWorkshop',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        iconURL: roboratchWorkshopIconURL,
+        insetIconURL: roboratchWorkshopInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.workshop.description"
+            />
+        ),
+        connectionIconURL: roboratchWorkshopConnectionIconURL,
+        connectionSmallIconURL: roboratchWorkshopConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    {
+        // name: 'RoboRatch',
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.name"
+            />
+        ),
+        extensionId: 'roboratch',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        iconURL: roboratchIconURL,
+        insetIconURL: roboratchInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.description"
+            />
+        ),
+        connectionIconURL: roboratchConnectionIconURL,
+        connectionSmallIconURL: roboratchConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch Beginner"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.beginner.name"
+            />
+        ),
+        extensionId: 'roborBeginner',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        // internetConnectionRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        iconURL: roboratchBeginnerIconURL,
+        insetIconURL: roboratchBeginnerInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.beginner.description"
+            />
+        ),
+        connectionIconURL: roboratchBeginnerConnectionIconURL,
+        connectionSmallIconURL: roboratchBeginnerConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch Jr"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.jr.name"
+            />
+        ),
+        extensionId: 'roborJr',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        // internetConnectionRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        iconURL: roboratchJrIconURL,
+        insetIconURL: roboratchJrInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch Jr [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatchJr' extension"
+                id="gui.extension.roboratch.jr.description"
+            />
+        ),
+        connectionIconURL: roboratchJrConnectionIconURL,
+        connectionSmallIconURL: roboratchJrConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    // {
+    //     name: (
+    //         <FormattedMessage
+    //             defaultMessage="RoboRatch Big"
+    //             description="Name for the 'RoboRatch' extension"
+    //             id="gui.extension.roboratch.big.name"
+    //         />
+    //     ),
+    //     extensionId: 'roborBig',
+    //     collaborator: 'MicroWorks',
+    //     bluetoothRequired: true,
+    //     // internetConnectionRequired: true,
+    //     featured: true,
+    //     disabled: false,
+    //     launchPeripheralConnectionFlow: true,
+    //     useAutoScan: false,
+    //     iconURL: roboratchBigIconURL,
+    //     insetIconURL: roboratchBigInsetIconURL,
+    //     description: (
+    //         <FormattedMessage
+    //             defaultMessage="Try using RoboRatch Big [Lightning][Moving][Speaking] functions."
+    //             description="Description for the 'RoboRatchBig' extension"
+    //             id="gui.extension.roboratch.big.description"
+    //         />
+    //     ),
+    //     connectionIconURL: roboratchBigConnectionIconURL,
+    //     connectionSmallIconURL: roboratchBigConnectionSmallIconURL,
+    //     connectingMessage: (
+    //         <FormattedMessage
+    //             defaultMessage="Connecting"
+    //             description="Message to help people connect to their roboratch."
+    //             id="gui.extension.roboratch.connectingMessage"
+    //         />
+    //     ),
+    //     helpLink: 'https://roboratch.jp/'
+    // },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch Develop"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.developer.name"
+            />
+        ),
+        extensionId: 'roborDevelop',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        // internetConnectionRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        iconURL: roboratchDeveloperIconURL,
+        insetIconURL: roboratchDeveloperInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.developer.description"
+            />
+        ),
+        connectionIconURL: roboratchDeveloperConnectionIconURL,
+        connectionSmallIconURL: roboratchDeveloperConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="RoboRatch Multi"
+                description="Name for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.multi.name"
+            />
+        ),
+        extensionId: 'multiRoboRatch',
+        collaborator: 'MicroWorks',
+        bluetoothRequired: true,
+        // internetConnectionRequired: true,
+        featured: true,
+        disabled: false,
+        launchPeripheralConnectionFlow: false,
+        useAutoScan: false,
+        iconURL: roboratchMultiIconURL,
+        insetIconURL: roboratchMultiInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Try using RoboRatch [Lightning][Moving][Speaking] functions."
+                description="Description for the 'RoboRatch' extension"
+                id="gui.extension.roboratch.multi.description"
+            />
+        ),
+        connectionIconURL: roboratchMultiConnectionIconURL,
+        connectionSmallIconURL: roboratchMultiConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their roboratch."
+                id="gui.extension.roboratch.connectingMessage"
+            />
+        ),
+        helpLink: 'https://roboratch.jp/'
+    },
+    {
+    
+    
         name: (
             <FormattedMessage
                 defaultMessage="Music"
@@ -110,7 +397,7 @@ export default [
         ),
         featured: true
     },
-    {
+/*    {
         name: (
             <FormattedMessage
                 defaultMessage="Face Sensing"
@@ -189,6 +476,7 @@ export default [
         ),
         featured: true
     },
+    */
     {
         name: 'micro:bit',
         extensionId: 'microbit',
@@ -232,8 +520,9 @@ export default [
             />
         ),
         helpLink: 'https://scratch.mit.edu/microbit'
-    },
-    {
+    }
+    /* ,
+   {
         name: 'Go Direct Force & Acceleration',
         extensionId: 'gdxfor',
         collaborator: 'Vernier',
@@ -413,4 +702,5 @@ export default [
         ),
         helpLink: 'https://scratch.mit.edu/wedo'
     }
+    */
 ];

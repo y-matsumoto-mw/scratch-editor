@@ -1522,6 +1522,28 @@ class Runtime extends EventEmitter {
     }
 
     /**
+     * Register an WebBLE device
+     * add by y.matsumoto microworks
+     * @param {string} idPrefix - the id of the extension.
+     * @return {object} extension | null
+     */
+    getRegisteredPeripheralExtension (idPrefix) {
+        const deviceList = [];
+        for (const key in this.peripheralExtensions){
+            if (key.indexOf(idPrefix) >= 0) {
+                if (this.peripheralExtensions[key]){
+                    deviceList.push(this.peripheralExtensions[key]);
+                }
+            }
+        }
+        if (deviceList.length === 0){
+            return null;
+        }
+        return deviceList;
+    }
+
+
+    /**
      * Tell the specified extension to scan for a peripheral.
      * @param {string} extensionId - the id of the extension.
      */

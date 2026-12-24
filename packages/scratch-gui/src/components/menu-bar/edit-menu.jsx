@@ -77,7 +77,9 @@ const EditMenu = ({
                     </MenuItem>
                 )}</DeletionRestorer>
                 <MenuSection>
-                    <TurboMode>{(toggleTurboMode, {turboMode}) => (
+                    {
+                    /* delete by y.matsumoto.mw */
+                    /* <TurboMode>{(toggleTurboMode, {turboMode}) => (
                         <MenuItem
                             onClick={toggleTurboMode}
                             isDataMenuItem
@@ -97,7 +99,7 @@ const EditMenu = ({
                                 />
                             )}
                         </MenuItem>
-                    )}</TurboMode>
+                    )}</TurboMode> */}
                 </MenuSection>
             </MenuBarMenu>
         </button>

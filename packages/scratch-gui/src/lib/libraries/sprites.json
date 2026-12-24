@@ -23097,5 +23097,63 @@
         ],
         "variables": {},
         "blocks": {}
+    },
+    {
+        "name": "RoboRatch-Red",
+        "tags": [
+            "roboratch"
+        ],
+        "isStage": false,
+        "costumes":[
+            {
+                "name": "RoboRatch-1",
+                "assetId": "486d8e736a517877e6f1c862a61aa509",
+                "bitmapResolution": 1,
+                "md5ext": "486d8e736a517877e6f1c862a61aa509.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 48,
+                "rotationCenterY": 50
+            },
+            {
+                "name": "RoboRatch-2",
+                "assetId": "a21d391408f76ee7224908beaea664c3",
+                "bitmapResolution": 1,
+                "md5ext": "a21d391408f76ee7224908beaea664c3.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 48,
+                "rotationCenterY": 50
+            },
+            {
+                "name": "RoboRatch-3",
+                "assetId": "ce8525a836041da2212ce59c0f59d3b4",
+                "bitmapResolution": 1,
+                "md5ext": "ce8525a836041da2212ce59c0f59d3b4.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 48,
+                "rotationCenterY": 50
+            },
+            {
+                "name": "RoboRatch-4",
+                "assetId": "532dfd4fa56ecda3ab4a860bf3b363cc",
+                "bitmapResolution": 1,
+                "md5ext": "532dfd4fa56ecda3ab4a860bf3b363cc.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 48,
+                "rotationCenterY": 50
+            }
+        ],
+        "sounds": [
+            {
+                "name": "meow",
+                "assetId": "83c36d806dc92327b9e7049a565c6bff",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 22050,
+                "sampleCount": 18688,
+                "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+        ],
+        "variables": {},
+        "blocks": {}
     }
 ]

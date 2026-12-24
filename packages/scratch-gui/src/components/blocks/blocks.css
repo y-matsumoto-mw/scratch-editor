@@ -57,7 +57,24 @@
         below that is for webkit browsers. It isn't possible to do the
         same for Firefox, so a different solution may be needed for them.
     */
-    -ms-overflow-style: none;
+    /* -ms-overflow-style: none; */
+    -ms-overflow-style: -webkit-scrollbar-track;
+    overflow-y: auto;
+    overflow-x: auto;
+        /*-ms-overflow-style: none;*/
+}
+
+/* modified by microworks y-matsumoto */
+.blocks :global(.blocklyToolboxDiv::-webkit-scrollbar) {
+    /*display: none;*/
+    display: inline-block;
+    width: 3px;
+    background-color: #fff;
+}
+
+/* add by microworks y-matsumoto */
+.blocks :global(.blocklyToolboxDiv::-webkit-scrollbar-thumb) {
+    background-color: #CECDCE;
 }
 
 [dir="rtl"] .blocks :global(.blocklyToolbox),
@@ -66,10 +83,12 @@
     border-left: 1px solid $ui-black-transparent;
 }
 
+/*
 .blocks :global(.blocklyToolbox::-webkit-scrollbar),
 .blocks :global(.blocklyToolboxDiv::-webkit-scrollbar) {
     display: none;
 }
+*/
 
 .blocks :global(.blocklyFlyout) {
     border-right: 1px solid $ui-black-transparent;
@@ -83,7 +102,15 @@
 
 
 .blocks :global(.blocklyBlockDragSurface) {
+    /*
+        Fix an issue where the drag surface was preventing hover events for sharing blocks.
+        This does not prevent user interaction on the blocks themselves.
+    */
+    pointer-events: none;
     z-index: $z-index-drag-layer; /* make blocks match gui drag layer */
+    /* make blocks match gui drag layer */
+    resize: horizontal;
+    /* add by Microworks y.matsumoto */
 }
 
 /*
@@ -99,3 +126,5 @@
     min-width: auto;
     min-height: auto;
 }
+
+

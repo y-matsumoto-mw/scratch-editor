@@ -125,5 +125,10 @@ export default defineMessages({
         defaultMessage: 'Letters',
         description: 'Tag for filtering a library for letters',
         id: 'gui.libraryTags.letters'
+    },
+    roboratch: {
+        defaultMessage: 'roboratch',
+        description: 'Tag for filtering a library for roboratch',
+        id: 'gui.libraryTags.roboratch'
     }
 });

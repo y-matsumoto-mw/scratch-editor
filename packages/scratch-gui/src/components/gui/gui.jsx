@@ -190,6 +190,8 @@ const GUIComponent = props => {
         onTelemetryModalOptIn,
         onTelemetryModalOptOut,
         onUpdateProjectThumbnail,
+        showTutorials, // add by y.matsumoto.mw
+        showDebug, // add by y.matsumoto.mw
         showComingSoon,
         showNewFeatureCallouts,
         soundsTabVisible,
@@ -357,6 +359,8 @@ const GUIComponent = props => {
                             isTotallyNormal={isTotallyNormal}
                             logo={logo}
                             renderLogin={renderLogin}
+                            showTutorials={showTutorials} // add by y.matsumoto.mw
+                            showDebug={showDebug} // add by y.matsumoto.mw
                             showComingSoon={showComingSoon}
                             onClickAbout={onClickAbout}
                             onClickLogo={onClickLogo}
@@ -653,6 +657,8 @@ GUIComponent.propTypes = {
     renderLogin: PropTypes.func,
     setTheme: PropTypes.func.isRequired,
     showComingSoon: PropTypes.bool,
+    showDebug: PropTypes.bool, // add by y.matsumoto.mw
+    showTutorials: PropTypes.bool, // add by y.matsumoto.mw
     showNewFeatureCallouts: PropTypes.bool,
     soundsTabVisible: PropTypes.bool,
     stageSizeMode: PropTypes.oneOf(Object.keys(STAGE_SIZE_MODES)),
@@ -677,8 +683,10 @@ GUIComponent.defaultProps = {
     blocksId: 'original',
     // TODO: Currently all of those are always true. Do we actually need them?
     canChangeLanguage: true,
-    canChangeColorMode: true,
-    canChangeTheme: true,
+    canChangeColorMode: false,
+    canChangeTheme: false,
+    // canChangeColorMode: true,
+    // canChangeTheme: true,
     canCreateNew: false,
     canEditTitle: false,
     canManageFiles: true,
@@ -693,9 +701,12 @@ GUIComponent.defaultProps = {
     isTotallyNormal: false,
     loading: false,
     menuBarHidden: false,
+    showDebug: false,
+    showTutorials: false, // add by y.matsumoto.mw
     showComingSoon: false,
     showNewFeatureCallouts: false,
     stageSizeMode: STAGE_SIZE_MODES.large,
+    // stageSizeMode: STAGE_SIZE_MODES.small, // modify by y.matsumoto.mw
     useExternalPeripheralList: false
 };
 
