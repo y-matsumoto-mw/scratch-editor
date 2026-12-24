@@ -78,3 +78,6 @@ TRADEMARK text eol=lf
 # Use CRLF for Windows-specific file types
 *.bat text eol=crlf
 *.cmd text eol=crlf
+
+# add by y.matsumoto.mw
+*.patch text eol=lf
