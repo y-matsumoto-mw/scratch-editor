@@ -46,6 +46,7 @@ import DebugModal from '../debug-modal/debug-modal.jsx';
 import {setPlatform} from '../../reducers/platform.js';
 import {setTheme} from '../../reducers/settings.js';
 import {PLATFORM} from '../../lib/platform.js';
+import {selectAnalyticsEventHandler} from '../../lib/analytics';
 import {MenuRefProvider} from '../../contexts/menu-ref-context.jsx';
 import {ModalFocusProvider} from '../../contexts/modal-focus-context.jsx';
 
@@ -172,6 +173,7 @@ const GUIComponent = props => {
         onActivateCostumesTab,
         onActivateSoundsTab,
         onActivateTab,
+        onAnalyticsEvent,
         onClickLogo,
         onExtensionButtonClick,
         onNewSpriteClick,
@@ -194,6 +196,7 @@ const GUIComponent = props => {
         showDebug, // add by y.matsumoto.mw
         showComingSoon,
         showNewFeatureCallouts,
+        showSaveToComputer,
         soundsTabVisible,
         stageSizeMode,
         targetIsStage,
@@ -324,6 +327,7 @@ const GUIComponent = props => {
                     ) : null}
                     {<DebugModal
                         isOpen={debugModalVisible}
+                        onAnalyticsEvent={onAnalyticsEvent}
                         onClose={onCloseDebugModal}
                     />}
                     {backdropLibraryVisible ? (
@@ -362,6 +366,7 @@ const GUIComponent = props => {
                             showTutorials={showTutorials} // add by y.matsumoto.mw
                             showDebug={showDebug} // add by y.matsumoto.mw
                             showComingSoon={showComingSoon}
+                            showSaveToComputer={showSaveToComputer}
                             onClickAbout={onClickAbout}
                             onClickLogo={onClickLogo}
                             onLogOut={onLogOut}
@@ -632,6 +637,7 @@ GUIComponent.propTypes = {
     onActivateCostumesTab: PropTypes.func,
     onActivateSoundsTab: PropTypes.func,
     onActivateTab: PropTypes.func,
+    onAnalyticsEvent: PropTypes.func.isRequired,
     onClickLogo: PropTypes.func,
     onExtensionButtonClick: PropTypes.func,
     onLogOut: PropTypes.func,
@@ -660,6 +666,7 @@ GUIComponent.propTypes = {
     showDebug: PropTypes.bool, // add by y.matsumoto.mw
     showTutorials: PropTypes.bool, // add by y.matsumoto.mw
     showNewFeatureCallouts: PropTypes.bool,
+    showSaveToComputer: PropTypes.bool,
     soundsTabVisible: PropTypes.bool,
     stageSizeMode: PropTypes.oneOf(Object.keys(STAGE_SIZE_MODES)),
     setPlatform: PropTypes.func,
@@ -704,6 +711,7 @@ GUIComponent.defaultProps = {
     showDebug: false,
     showTutorials: false, // add by y.matsumoto.mw
     showComingSoon: false,
+    showSaveToComputer: false,
     showNewFeatureCallouts: false,
     stageSizeMode: STAGE_SIZE_MODES.large,
     // stageSizeMode: STAGE_SIZE_MODES.small, // modify by y.matsumoto.mw
@@ -716,7 +724,8 @@ const mapStateToProps = state => ({
     stageSizeMode: state.scratchGui.stageSize.stageSize,
     colorMode: state.scratchGui.settings.colorMode,
     theme: state.scratchGui.settings.theme,
-    backpackConfigured: !!state.scratchGui.config.storage?.backpackStorage
+    backpackConfigured: !!state.scratchGui.config.storage?.backpackStorage,
+    onAnalyticsEvent: selectAnalyticsEventHandler(state)
 });
 
 const mapDispatchToProps = dispatch => ({

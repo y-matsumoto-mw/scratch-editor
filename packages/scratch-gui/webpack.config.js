@@ -81,11 +81,11 @@ const baseConfig = new ScratchWebpackConfigBuilder(
     .addPlugin(new CopyWebpackPlugin({
         patterns: [
             {
-                from: '../../node_modules/scratch-blocks/media',
+                from: '../../node_modules/@scratch/scratch-blocks/media',
                 to: 'static/blocks-media/default'
             },
             {
-                from: '../../node_modules/scratch-blocks/media',
+                from: '../../node_modules/@scratch/scratch-blocks/media',
                 to: 'static/blocks-media/high-contrast'
             },
             {
@@ -169,6 +169,7 @@ const buildConfig = baseConfig.clone()
             guistandalone: './src/playground/standalone.jsx',
             blocksonly: './src/playground/blocks-only.jsx',
             compatibilitytesting: './src/playground/compatibility-testing.jsx',
+            sitemaintenance: './src/playground/site-maintenance.jsx',
             player: './src/playground/player.jsx'
         },
         output: {
