@@ -59,8 +59,8 @@
     */
     /* -ms-overflow-style: none; */
     -ms-overflow-style: -webkit-scrollbar-track;
-    overflow-y: auto;
-    overflow-x: auto;
+    /* overflow-y: auto; */
+    overflow-x: auto !important;
         /*-ms-overflow-style: none;*/
 }
 
@@ -76,6 +76,7 @@
 .blocks :global(.blocklyToolboxDiv::-webkit-scrollbar-thumb) {
     background-color: #CECDCE;
 }
+
 
 [dir="rtl"] .blocks :global(.blocklyToolbox),
 [dir="rtl"] .blocks :global(.blocklyToolboxDiv) {
@@ -93,6 +94,17 @@
 .blocks :global(.blocklyFlyout) {
     border-right: 1px solid $ui-black-transparent;
     box-sizing: content-box;
+    /* added by y.matsumoto.mw */
+    min-width: 280px; 
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* added by y.matsumoto.mw */
+.blocks :global(svg.blocklyFlyout),
+.blocks :global(.blocklyFlyoutBackground) {
+    min-width: 280px;
+    overflow: visible;
 }
 
 [dir="rtl"] .blocks :global(.blocklyFlyout) {

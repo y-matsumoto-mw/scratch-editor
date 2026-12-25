@@ -176,6 +176,19 @@ class Blocks extends React.Component {
         addFunctionListener(this.workspace, 'zoom', this.onWorkspaceMetricsChange);
         this.workspace.getToolbox().selectItemByPosition(0);
 
+        // add by y.matsumoto.mw
+        this.scheduleFlyoutSync();
+        const flyout = this.blocks && this.blocks.querySelector('.blocklyFlyout');
+        if (flyout && typeof MutationObserver !== 'undefined') {
+            this._flyoutObserver = new MutationObserver(() => this.scheduleFlyoutSync());
+            this._flyoutObserver.observe(flyout, {
+                attributes: true,
+                attributeFilter: ['style', 'transform', 'width'],
+                subtree: false
+            });
+        }
+        // add end by y.matsumoto.mw
+
         this.attachVM();
         // Only update blocks/vm locale when visible to avoid sizing issues
         // If locale changes while not visible it will get handled in didUpdate
@@ -254,6 +267,16 @@ class Blocks extends React.Component {
         // ensuring no block is focused when dispose() runs.
         this.ScratchBlocks.WidgetDiv.hide();
         this.ScratchBlocks.getFocusManager().focusNode(this.workspace);
+        // add start by y.matsumoto.mw
+        if (this._flyoutRafId) {
+            cancelAnimationFrame(this._flyoutRafId);
+            this._flyoutRafId = null;
+        }
+        if (this._flyoutObserver) {
+            this._flyoutObserver.disconnect();
+            this._flyoutObserver = null;
+        }
+        // add end by y.matsumoto.mw
         this.workspace.dispose();
         clearTimeout(this.toolboxUpdateTimeout);
 
@@ -278,6 +301,69 @@ class Blocks extends React.Component {
                 });
             });
     }
+
+    // add by y.matsumoto.mw
+    scheduleFlyoutSync () {
+        if (this._flyoutRafId) {
+            cancelAnimationFrame(this._flyoutRafId);
+        }
+        this._flyoutRafId = requestAnimationFrame(() => {
+            this._flyoutRafId = null;
+            this.syncFlyoutLayout();
+        });
+    }
+
+    // add by y.matsumoto.mw
+    syncFlyoutLayout () {
+        if (this._isSyncingFlyout || !this.workspace) return;
+        this._isSyncingFlyout = true;
+
+        try {
+            const root = this.blocks || document;
+            const flyout = root.querySelector('.blocklyFlyout');
+            if (!flyout) return;
+
+            const minWidth = 360;
+            const maxWidth = Math.max(minWidth, Math.floor(window.innerWidth * 0.45));
+            const blockCanvas = flyout.querySelector('.blocklyBlockCanvas');
+            const canvasWidth = blockCanvas ? blockCanvas.getBoundingClientRect().width : 0;
+            const targetWidth = Math.min(maxWidth, Math.max(minWidth, Math.ceil(canvasWidth + 48)));
+
+            const svg = flyout.matches('svg') ? flyout : flyout.querySelector('svg');
+            if (svg) {
+                svg.setAttribute('width', String(targetWidth));
+                svg.style.overflow = 'visible';
+            }
+
+            const bg = flyout.querySelector('.blocklyFlyoutBackground');
+            if (bg) {
+                bg.setAttribute('width', String(targetWidth));
+            }
+
+            flyout.querySelectorAll('clipPath rect').forEach(rect => {
+                rect.setAttribute('width', String(targetWidth));
+            });
+
+            const targetX = Math.max(0, targetWidth - 14);
+            flyout.querySelectorAll('.blocklyScrollbarVertical').forEach(sb => {
+                const transform = sb.getAttribute('transform') || '';
+                if (/translate\([^)]+\)/.test(transform)) {
+                    sb.setAttribute(
+                        'transform',
+                        transform.replace(
+                            /translate\(\s*[^,]+,\s*([^)]+)\)/,
+                            (_, y) => `translate(${targetX}, ${y})`
+                        )
+                    );
+                } else {
+                    sb.style.left = `${targetX}px`;
+                }
+            });
+        } finally {
+            this._isSyncingFlyout = false;
+        }
+    }
+
 
     updateToolbox () {
         this.toolboxUpdateTimeout = false;
@@ -309,6 +395,7 @@ class Blocks extends React.Component {
                         (newCategoryScrollPosition * scale) + offsetWithinCategory
                     );
             }
+            this.scheduleFlyoutSync(); // add by y.matsumoto.mw
         });
         this.workspace.getToolbox().forceRerender();
         this._renderedToolboxXML = this.props.toolboxXML;
