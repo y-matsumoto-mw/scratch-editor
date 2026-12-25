@@ -397,7 +397,7 @@ export default [
         ),
         featured: true
     },
-/*    {
+    /*    {
         name: (
             <FormattedMessage
                 defaultMessage="Face Sensing"

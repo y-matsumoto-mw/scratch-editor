@@ -67,6 +67,7 @@ export default appTarget => {
 
     root.render(
         // important: this is checking whether `simulateScratchDesktop` is truthy, not just defined!
+        // modified by y.matsumoto.mw
         simulateScratchDesktop ?
             <WrappedGui
                 canEditTitle

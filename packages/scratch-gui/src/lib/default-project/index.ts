@@ -11,7 +11,6 @@ import roboratchwalk1 from '!raw-loader!./roboratch-walk01-red.svg?';
 import roboratchwalk2 from '!raw-loader!./roboratch-walk02-red.svg?';
 import roboratchwalk3 from '!raw-loader!./roboratch-walk03-red.svg?';
 import roboratch4 from '!raw-loader!./roboratch-red.svg?';
-import costume2 from '!raw-loader!./0fb9be3e8397c983338cb71dc84d0b25.svg?';
 
 
 declare function require (path: 'fastestsmallesttextencoderdecoder'): {TextEncoder: typeof TextEncoder};

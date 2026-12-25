@@ -690,8 +690,8 @@ GUIComponent.defaultProps = {
     blocksId: 'original',
     // TODO: Currently all of those are always true. Do we actually need them?
     canChangeLanguage: true,
-    canChangeColorMode: false,
-    canChangeTheme: false,
+    canChangeColorMode: false, // modify by y.matsumoto.mw
+    canChangeTheme: false, // modify by y.matsumoto.mw
     // canChangeColorMode: true,
     // canChangeTheme: true,
     canCreateNew: false,
@@ -708,7 +708,7 @@ GUIComponent.defaultProps = {
     isTotallyNormal: false,
     loading: false,
     menuBarHidden: false,
-    showDebug: false,
+    showDebug: false, // add by y.matsumoto.mw
     showTutorials: false, // add by y.matsumoto.mw
     showComingSoon: false,
     showSaveToComputer: false,

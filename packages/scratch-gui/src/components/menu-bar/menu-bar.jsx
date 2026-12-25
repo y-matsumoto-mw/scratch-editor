@@ -765,7 +765,8 @@ MenuBar.propTypes = {
 };
 
 MenuBar.defaultProps = {
-    logo: scratchLogo,
+    // logo: scratchLogo, // modified by y.matsumoto.mw
+    logo: roboratchLogo,
     onShare: () => {}
 };
 
